@@ -105,7 +105,7 @@ mettici la foto (es. `luca.jpg`) e togli i segni di commento attorno a
 Barra in alto, colonna laterale e footer sono ripetuti in ogni pagina (è il
 prezzo di non usare programmi). Per cambiarli ovunque in un colpo solo usa in
 VS Code **Cerca e sostituisci nei file**: `Ctrl+Shift+H`. Per esempio cerca
-`github.com/lookka` e sostituisci con `github.com/lmelani`.
+`github.com/lookka` e sostituisci con `github.com/lucamelani`.
 
 ### Aggiungere una pagina nuova
 
@@ -155,25 +155,25 @@ Niente di quello che pubblichi va perso.
 
 ---
 
-## 6. Cambiare indirizzo in `lmelani.github.io`
+## 6. Cambiare indirizzo in `lucamelani.github.io`
 
 L'indirizzo `NOME.github.io` dipende dal tuo **nome utente** GitHub, quindi per
 cambiarlo devi rinominare l'account.
 
-1. Apri `https://github.com/lmelani`: se dà errore 404, il nome è libero.
+1. Apri `https://github.com/lucamelani`: se dà errore 404, il nome è libero.
 2. GitHub → foto in alto a destra → **Settings** → **Account** →
-   **Change username** → `lmelani`.
-3. Apri il repository (ora `lmelani/lookka.github.io`) → **Settings** →
-   in *Repository name* scrivi `lmelani.github.io` → **Rename**.
+   **Change username** → `lucamelani`.
+3. Apri il repository (ora `lucamelani/lookka.github.io`) → **Settings** →
+   in *Repository name* scrivi `lucamelani.github.io` → **Rename**.
 4. **Settings → Pages**: controlla che sia *Deploy from a branch*, `main`,
-   `/(root)`. Dopo qualche minuto il sito è su `https://lmelani.github.io`.
+   `/(root)`. Dopo qualche minuto il sito è su `https://lucamelani.github.io`.
 5. Nella cartella del sito sul tuo PC, aggiorna l'indirizzo del repository:
 
    ```bash
-   git remote set-url origin https://github.com/lmelani/lmelani.github.io.git
+   git remote set-url origin https://github.com/lucamelani/lucamelani.github.io.git
    ```
 
-6. Con `Ctrl+Shift+H` sostituisci `github.com/lookka` con `github.com/lmelani`
+6. Con `Ctrl+Shift+H` sostituisci `github.com/lookka` con `github.com/lucamelani`
    in tutte le pagine, poi commit e push.
 
 Attenzione: il vecchio indirizzo `lookka.github.io` **smette di funzionare**
