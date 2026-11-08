@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal projects by Luca Melani: Bachelor's thesis on quantum decoherence, and a LaTeX note-taking workflow.">
+  <title>Projects — Luca Melani</title>
+  <link rel="stylesheet" href="style.css?v=20261108">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Luca Melani</a>
+    <nav aria-label="Main navigation">
+      <a href="notes.html">Lecture notes</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <!-- <img class="avatar" src="images/luca.jpg" alt="Luca Melani"> -->
+      <p class="sidebar-name">Luca Melani</p>
+      <p class="sidebar-tagline">Theoretical Physics student</p>
+      <ul class="sidebar-links">
+        <li>Turin, Italy</li>
+        <li><a href="https://www.unito.it">University of Turin</a></li>
+        <li><a href="mailto:luca.melani@edu.unito.it">Email</a></li>
+        <li><a href="https://github.com/lookka">GitHub</a></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h1>Projects</h1>
+
+      <p class="lead">A few things I have worked on alongside my courses.</p>
+
+      <article class="entry">
+        <h3><a href="tesi.html">Comparative models of quantum decoherence</a></h3>
+        <p class="meta">Bachelor's thesis · University of Turin · 2025/26</p>
+        <p>A comparison between collisional and gravitational decoherence, and the conditions under which gravity could become the dominant mechanism. Supervised by Prof. Nicolao Fornengo.</p>
+      </article>
+
+      <article class="entry">
+        <h3><a href="latex-workflow.html">Taking physics notes in LaTeX on Windows</a></h3>
+        <p class="meta">Tutorial · October 2026</p>
+        <p>How I take physics notes in LaTeX during lectures, with VS Code, Vim-style snippets and Inkscape for the figures. It took me a while to put this setup together, so I wrote it down in the hope of saving someone else the effort. Configuration files included.</p>
+      </article>
+
+    </main>
+
+  </div>
+
+  <footer>
+    <p>© <span id="year"></span> Luca Melani</p>
+    <p><a href="about.html">Disclaimer &amp; licensing</a></p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

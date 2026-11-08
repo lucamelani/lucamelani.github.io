@@ -1,35 +1,60 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="About this website, its study notes, and their terms of use." />
-    <title>About — Luca Melani</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="site-header"><a class="wordmark" href="index.html">Luca Melani</a><nav aria-label="Main navigation"><a href="index.html#notes">Lecture notes</a><a href="index.html#projects">Projects</a><a href="about.html">About</a></nav></header>
-    <main class="about-page">
-      <p class="eyebrow">ABOUT THIS WEBSITE</p>
-      <h1>Notes are a starting point,<br />not the final word.</h1>
-      <div class="long-copy">
-        <h2>Why this space exists</h2>
-        <p>I created this website to collect the material I produce during my Master's degree in Theoretical Physics at the University of Turin. Rewriting and organising notes is part of how I study. Publishing the result makes it easier for me to keep it in one place and, I hope, may prove useful to other students too.</p>
-        <p>Alongside lecture notes, I may share personal projects, ideas, and reading suggestions related to the areas of physics that interest me most—especially theoretical physics.</p>
-        <h2>Disclaimer</h2>
-        <p>All notes and other material on this website are personal work, prepared by a student for study purposes. They have not been reviewed, approved, or endorsed by lecturers, teaching assistants, or the University of Turin. They may contain errors, omissions, or outdated information.</p>
-        <p>They are not a replacement for attending lectures, consulting course material, or reading the recommended textbooks. Please treat them as a reference or comparison point and verify any result that matters for your studies or work.</p>
-        <h2>Licensing</h2>
-        <p><strong>Pyxis is an exception:</strong> its software, bundled documentation and examples are released under the MIT license included in the downloads. The website's general Creative Commons terms do not replace that software license. Asymptote, TeX, Ghostscript and other external dependencies retain their own licenses.</p>
-        <p>Unless otherwise stated, Luca Melani’s original material on this website is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0)</a>.</p>
-        <p>You are welcome to share and adapt the original material for non-commercial purposes, provided that you give appropriate credit to Luca Melani, link to this license, and clearly indicate any changes. If you share an adapted version, you must release it under the same CC BY-NC-SA 4.0 license. This license applies only to original material for which I hold the rights; any third-party material remains subject to its own terms.</p>
-        <p>A suitable credit line is: <em>“Based on original material by Luca Melani, licensed under CC BY-NC-SA 4.0. Changes have been made.”</em></p>
-      </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About this website, its study notes, and their terms of use.">
+  <title>About — Luca Melani</title>
+  <link rel="stylesheet" href="style.css?v=20261108">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Luca Melani</a>
+    <nav aria-label="Main navigation">
+      <a href="notes.html">Lecture notes</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <!-- <img class="avatar" src="images/luca.jpg" alt="Luca Melani"> -->
+      <p class="sidebar-name">Luca Melani</p>
+      <p class="sidebar-tagline">Theoretical Physics student</p>
+      <ul class="sidebar-links">
+        <li>Turin, Italy</li>
+        <li><a href="https://www.unito.it">University of Turin</a></li>
+        <li><a href="mailto:luca.melani@edu.unito.it">Email</a></li>
+        <li><a href="https://github.com/lookka">GitHub</a></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h1>About this website</h1>
+
+      <h2>Why this space exists</h2>
+      <p>Rewriting and reorganising my notes is how I study. At some point it seemed a pity to leave everything in a folder on my laptop, so I decided to put it here: it's easier for me to keep track of it, and it might help another student who is working through the same courses.</p>
+      <p>Everything here is free, and I intend to keep it that way. Alongside the notes I may occasionally add projects, ideas or reading suggestions, mostly about the parts of theoretical physics that I find most interesting.</p>
+
+      <h2>Disclaimer</h2>
+      <p>I'm a student, not a lecturer. The notes and the other material on this website have not been reviewed or endorsed by lecturers, teaching assistants or the University of Turin, and they will contain errors, omissions and probably a few misunderstandings.</p>
+      <p>They are not a substitute for lectures or for the recommended textbooks. If you use them, compare them with your own notes and check anything that really matters.</p>
+
+      <h2>Licensing</h2>
+      <p>In short: you may share and adapt anything you find here for non-commercial purposes, as long as you credit me and release your version under the same terms.</p>
+      <p>More formally, unless otherwise stated, my original material on this website is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0)</a>. This applies only to material for which I hold the rights; any third-party material remains subject to its own terms. A suitable credit line is: <em>“Based on original material by Luca Melani, licensed under CC BY-NC-SA 4.0. Changes have been made.”</em></p>
+      <p>One exception: my <a href="tesi.html">Bachelor's thesis</a> is licensed under CC BY-NC-ND 4.0, which allows sharing but not modified versions.</p>
     </main>
-    <footer><p>© <span id="year"></span> Luca Melani</p><p><a href="index.html">Home</a> · <a href="mailto:luca.melani@edu.unito.it">Email</a></p></footer>
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  </body>
+
+  </div>
+
+  <footer>
+    <p>© <span id="year"></span> Luca Melani</p>
+    <p><a href="index.html">Home</a></p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
 </html>
