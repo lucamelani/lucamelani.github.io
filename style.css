@@ -126,6 +126,7 @@ img  { max-width: 100%; height: auto; }
 .entry h2, .entry h3 { font-size: 1.15rem; margin: 0 0 4px; }
 .entry p { margin: 0 0 .5em; }
 .meta { color: var(--muted); font-size: .88rem; }
+.entry .details { font-size: .9rem; margin: 6px 0 10px; }
 
 /* Riquadro per avvisi brevi (es. disclaimer) */
 .note {

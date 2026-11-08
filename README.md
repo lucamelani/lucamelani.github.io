@@ -67,15 +67,22 @@ La pagina si aggiorna da sola ogni volta che salvi.
    ```html
    <article class="entry">
      <h3><a href="dispense/NOME-FILE.pdf">Course name</a></h3>
-     <p class="meta">Prof. Name Surname · Academic year 2026/27 · Language: EN · Last update: 8 November 2026</p>
-     <p>Two or three sentences on what the notes cover and how they are organised.</p>
+     <dl class="details">
+       <dt>Lecturer</dt><dd>Prof. Name Surname</dd>
+       <dt>Academic year</dt><dd>2026/27, first semester</dd>
+       <dt>Language</dt><dd>English</dd>
+       <dt>Published</dt><dd>day month year</dd>
+       <dt>Last update</dt><dd>day month year</dd>
+     </dl>
+     <p>What the notes cover and how they are organised.</p>
    </article>
    ```
 
    Copialo **fuori** dal commento (sotto `<h2>Notes</h2>`), cambia nome del file,
-   titolo, docente, data e descrizione.
-3. Cancella il blocco "First set of notes — coming soon", che non serve più.
-4. Quando aggiorni il PDF, sostituisci il file con lo stesso nome e cambia solo
+   titolo, docente, date e descrizione. Il blocco già pronto di IQFT è un buon
+   esempio da guardare. `<dl>` è un elenco di coppie: `<dt>` è l'etichetta,
+   `<dd>` il valore. Se ti serve un campo in più, aggiungi un'altra coppia.
+3. Quando aggiorni il PDF, sostituisci il file con lo stesso nome e cambia solo
    la data di *Last update*.
 
 Le dispense più recenti mettile in alto. Un progetto nuovo si aggiunge allo
