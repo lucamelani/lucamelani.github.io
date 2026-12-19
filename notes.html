@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Lecture notes for Master's courses in Theoretical Physics at the University of Turin, by Luca Melani.">
   <title>Lecture notes — Luca Melani</title>
-  <link rel="stylesheet" href="style.css?v=20261108">
+  <link rel="stylesheet" href="style.css?v=20261219">
 </head>
 <body>
 
@@ -47,9 +47,15 @@
            2. Copia il blocco <article> qui sotto (da <article> a </article>),
               togli i segni di commento e cambia testo e link.
            3. Le dispense più recenti mettile in alto.
+           4. Copertina: dalla cartella del sito lancia
+                pdftoppm -jpeg -r 40 -singlefile dispense/NOME-FILE.pdf dispense/covers/NOME
+           5. Aggiungi una riga in "Updates" in fondo alla pagina.
 
-      <article class="entry">
+      <article class="entry with-cover">
+        <a class="cover" href="dispense/NOME-FILE.pdf"><img src="dispense/covers/NOME.jpg" alt="Cover of the Course name notes" width="110" height="156" loading="lazy"></a>
+        <div>
         <h3><a href="dispense/NOME-FILE.pdf">Course name</a></h3>
+        <p class="meta"><a href="dispense/NOME-FILE.pdf">PDF</a> · N pages · <a href="mailto:lucamelani22@gmail.com?subject=SIGLA%20notes%20%E2%80%93%20error">Report an error</a></p>
         <dl class="details">
           <dt>Lecturer</dt><dd>Prof. Name Surname</dd>
           <dt>Academic year</dt><dd>2026/27, first semester</dd>
@@ -58,13 +64,19 @@
           <dt>Last update</dt><dd>day month year</dd>
         </dl>
         <p>What the notes cover and how they are organised.</p>
+        </div>
       </article>
            ============================================================= -->
 
-      <article class="entry">
+      <article class="entry with-cover">
+        <a class="cover" href="dispense/fqft-notes.pdf?v=20261219"><img src="dispense/covers/fqft.jpg" alt="Cover of the Foundations of Quantum Field Theory notes" width="110" height="156" loading="lazy"></a>
+        <div>
         <h3><a href="dispense/fqft-notes.pdf?v=20261219">Foundations of Quantum Field Theory</a></h3>
+        <p class="meta"><a href="dispense/fqft-notes.pdf?v=20261219">PDF</a> · 124 pages · <a href="mailto:lucamelani22@gmail.com?subject=FQFT%20notes%20%E2%80%93%20error">Report an error</a></p>
         <dl class="details">
           <dt>Lecturer</dt><dd>Prof. Carlo Angelantonj</dd>
+          <dt>Builds on</dt><dd>Introduction to Quantum Field Theory</dd>
+          <dt>References</dt><dd>Srednicki; Iliopoulos and Tomaras</dd>
           <dt>Academic year</dt><dd>2026/27, first semester</dd>
           <dt>Language</dt><dd>English</dd>
           <dt>Published</dt><dd>19 December 2026</dd>
@@ -72,12 +84,17 @@
         </dl>
         <p>The second course on quantum field theory, which follows Introduction to Quantum Field Theory. Here the theory is rebuilt with Feynman's path integral: generating functionals, Green functions and perturbation theory for the scalar field, then Grassmann variables and the Dirac field, with Yukawa theory as the first interacting example. The notes then go through scattering (asymptotic states, the LSZ reduction formula and cross sections), the quantisation of gauge fields up to Yang–Mills theory and the Faddeev–Popov method, and QED processes such as Bhabha and Compton scattering. The last part covers spontaneous symmetry breaking, the Higgs mechanism and the electroweak theory, with its lepton and quark sectors.</p>
         <p>The course follows two textbooks: Srednicki, <em>Quantum Field Theory</em>, for the calculations, and Iliopoulos and Tomaras, <em>Elementary Particle Physics</em>, for the physics.</p>
+        </div>
       </article>
 
-      <article class="entry">
+      <article class="entry with-cover">
+        <a class="cover" href="dispense/icq-notes.pdf?v=20261219"><img src="dispense/covers/icq.jpg" alt="Cover of the Introduction to Quantum Computing notes" width="110" height="156" loading="lazy"></a>
+        <div>
         <h3><a href="dispense/icq-notes.pdf?v=20261219">Introduction to Quantum Computing</a></h3>
+        <p class="meta"><a href="dispense/icq-notes.pdf?v=20261219">PDF</a> · 184 pages · <a href="mailto:lucamelani22@gmail.com?subject=ICQ%20notes%20%E2%80%93%20error">Report an error</a></p>
         <dl class="details">
           <dt>Lecturers</dt><dd>Prof. Sujay Ashok, Prof. Marco Billò</dd>
+          <dt>References</dt><dd>Nielsen and Chuang; Kaye, Laflamme and Mosca</dd>
           <dt>Academic year</dt><dd>2026/27, first semester</dd>
           <dt>Language</dt><dd>English</dd>
           <dt>Published</dt><dd>16 December 2026</dd>
@@ -85,10 +102,14 @@
         </dl>
         <p>A first course on quantum information and computation. The notes start from the physical nature of computation and the linear algebra of qubits, then go through the postulates of quantum mechanics, density operators, entanglement and Bell inequalities. The classical theory of computation follows (Turing machines, circuits, complexity and reversible computing), and is then extended to quantum circuits and universality. The last part covers the first quantum algorithms, the quantum Fourier transform, phase estimation and order finding, up to Shor's factoring algorithm and RSA cryptography.</p>
         <p>The first eight lectures were given by Prof. Ashok, the remaining ones by Prof. Billò. The main reference of the course is Nielsen and Chuang, <em>Quantum Computation and Quantum Information</em>.</p>
+        </div>
       </article>
 
-      <article class="entry">
+      <article class="entry with-cover">
+        <a class="cover" href="dispense/iqft-notes.pdf"><img src="dispense/covers/iqft.jpg" alt="Cover of the Introduction to Quantum Field Theory notes" width="110" height="156" loading="lazy"></a>
+        <div>
         <h3><a href="dispense/iqft-notes.pdf">Introduction to Quantum Field Theory</a></h3>
+        <p class="meta"><a href="dispense/iqft-notes.pdf">PDF</a> · 151 pages · <a href="mailto:lucamelani22@gmail.com?subject=IQFT%20notes%20%E2%80%93%20error">Report an error</a></p>
         <dl class="details">
           <dt>Lecturer</dt><dd>Prof. Mariaelena Boglione</dd>
           <dt>Academic year</dt><dd>2026/27, first semester</dd>
@@ -98,7 +119,15 @@
         </dl>
         <p>The first course on quantum field theory of the Master's degree. The notes start from the problems of relativistic quantum mechanics and build the theory step by step: the Lorentz and Poincaré groups and their representations, classical field theory, canonical quantization, propagators, interactions and perturbation theory, and a first look at loop corrections and divergences.</p>
         <p>I followed the lectures and the conventions of the course, adding the derivations and the reasoning I needed to actually understand each step. The appendices cover some background I had to recover along the way: topology, group theory, and a few longer calculations.</p>
+        </div>
       </article>
+      <h2>Updates</h2>
+      <p class="meta">Changes to the notes, newest first.</p>
+      <ul class="updates">
+        <li><span class="date">19 Dec 2026</span> Foundations of Quantum Field Theory: first version. Introduction to Quantum Computing: revised.</li>
+        <li><span class="date">16 Dec 2026</span> Introduction to Quantum Computing: first version.</li>
+        <li><span class="date">8 Nov 2026</span> Introduction to Quantum Field Theory: first version.</li>
+      </ul>
     </main>
 
   </div>

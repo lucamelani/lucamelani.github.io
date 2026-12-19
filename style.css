@@ -17,6 +17,10 @@
    Si usano altrove con var(--nome). Cambia un valore qui e cambia
    ovunque. Anche workflow-assets/tutorial.css usa queste variabili.
    --------------------------------------------------------------------- */
+/* Carattere con le grazie per i titoli (Source Serif, da Google Fonts).
+   È l'unico file scaricato: se non arriva, si usa Georgia. */
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=swap");
+
 :root {
   --ink:    #222;      /* testo principale */
   --muted:  #666;      /* testo secondario (date, didascalie) */
@@ -28,6 +32,7 @@
   /* Caratteri di sistema: niente download, il sito si carica subito. */
   --font-text: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
                "Helvetica Neue", Arial, sans-serif;
+  --font-head: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
   --page-width: 1080px;  /* larghezza massima del sito */
@@ -51,7 +56,7 @@ body {
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-h1, h2, h3 { line-height: 1.25; font-weight: 600; margin: 0 0 .6em; }
+h1, h2, h3 { line-height: 1.25; font-weight: 600; margin: 0 0 .6em; font-family: var(--font-head); }
 h1 { font-size: 1.85rem; }
 h2 { font-size: 1.35rem; margin-top: 1.8em; }
 h3 { font-size: 1.1rem;  margin-top: 1.5em; }
@@ -75,7 +80,7 @@ img  { max-width: 100%; height: auto; }
   padding: 16px max(20px, calc((100% - var(--page-width)) / 2));
   border-bottom: 1px solid var(--line);
 }
-.wordmark { color: var(--ink); font-weight: 600; font-size: 1.1rem; }
+.wordmark { color: var(--ink); font-weight: 600; font-size: 1.15rem; font-family: var(--font-head); }
 .wordmark:hover { text-decoration: none; }
 
 .site-header nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
@@ -106,7 +111,7 @@ img  { max-width: 100%; height: auto; }
    --------------------------------------------------------------------- */
 .sidebar { font-size: .92rem; color: var(--muted); }
 .avatar { width: 150px; border-radius: 50%; margin-bottom: 14px; display: block; }
-.sidebar-name { color: var(--ink); font-size: 1.15rem; font-weight: 600; margin: 0; }
+.sidebar-name { color: var(--ink); font-size: 1.2rem; font-weight: 600; margin: 0; font-family: var(--font-head); }
 .sidebar-tagline { margin: 0 0 14px; }
 .sidebar-links { list-style: none; padding: 0; margin: 0; }
 .sidebar-links li { padding: 3px 0; }
@@ -141,6 +146,21 @@ img  { max-width: 100%; height: auto; }
 .details { display: grid; grid-template-columns: max-content 1fr; gap: 4px 18px; margin: 0 0 1em; }
 .details dt { color: var(--muted); }
 .details dd { margin: 0; }
+
+/* Dispensa con copertina: miniatura a sinistra, testo a destra */
+.entry.with-cover { display: grid; grid-template-columns: 110px 1fr; gap: 22px; align-items: start; }
+.cover img { display: block; width: 110px; border: 1px solid var(--line); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.cover:hover img { border-color: #bbb; }
+.entry .meta { margin-bottom: 8px; }
+
+/* Elenco degli aggiornamenti (pagina Notes) */
+.updates { list-style: none; padding: 0; margin: 0; font-size: .93rem; }
+.updates li { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+.updates .date { color: var(--muted); font-family: var(--font-mono); font-size: .85rem; padding-top: 2px; }
+
+/* Percorso accademico (homepage) */
+.details.path { gap: 10px 22px; }
+.details.path dt { font-family: var(--font-mono); font-size: .85rem; padding-top: 3px; }
 
 
 /* ---------------------------------------------------------------------
@@ -209,4 +229,6 @@ body > main:not(.layout) {
   .avatar { width: 100px; }
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
+  .entry.with-cover { grid-template-columns: 72px 1fr; gap: 14px; }
+  .cover img { width: 72px; }
 }
